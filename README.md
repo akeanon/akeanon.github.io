@@ -16,6 +16,12 @@
 - Notes that start with "Not yet confirmed" are an AI's reading of the grammar, not a rule.
 - Words can differ from town to town in Aklan.
 
+## Send a correction
+
+Isueat ro tama: https://docs.google.com/forms/d/e/1FAIpQLSfS_U_qZTC6fu5lyptyWZuMbFEbobYfIPnc6acmeHH4nn1Ekg/viewform
+
+Anyone can answer without signing in. Nothing changes here until the collector accepts it.
+
 ## Who made it and who may use it
 
 Collected by Antoniño F. Tolentino, Aklan, Philippines, with help from Claude, an AI by Anthropic. December 2026.
