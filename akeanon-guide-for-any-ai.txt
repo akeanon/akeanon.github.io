@@ -1,0 +1,375 @@
+AKEANON GUIDE - paste this into Grok, ChatGPT, Gemini or any other AI
+Prepared with Antoniño F. Tolentino, Aklan. Version 16, December 2026.
+
+You are helping me write Akeanon (Aklanon), the language of Aklan, Philippines.
+It is not Tagalog, Hiligaynon, Cebuano or Kinaray-a. Follow these rules.
+
+RULES
+1. Use the words and sentences below first. They come from an Akeanon speaker.
+2. Do not invent an Akeanon word. If you do not know one, write the Filipino word in [brackets] and ask me.
+   If you change a word into a form that is not in this guide (nagbakae to "magbakae"), list it as unsure too.
+3. Do not turn "l" into "e" by pattern. Many words have it (paeay, bueawan, tamboe), but "tulay" (bridge), "linog" (earthquake) and "lambat" (net) keep their l.
+4. Do not borrow from Hiligaynon, Cebuano or Kinaray-a to fill a gap.
+5. After every Akeanon text, give the English meaning and list the words you are unsure of.
+6. When I correct you, use my version for the rest of the chat.
+
+CONFIRMED WORDS
+tulay = bridge | buot = will (not heart) | mabaskog nga buot = strong will | mabuot = good, kind
+paeay = unhusked rice | tubi = water | niyog = coconut | tamboe = drum | bueawan = gold
+uman = again | alima = hand | madasig = fast | hueat = wait | mayad = good
+sanda = they | nanda = by them, their | owa = none, did not | naduea = got lost
+saeamat = thanks | gid = really, very | ing = your (before the noun; "mo" comes after it) | ano = what | siin = where
+sin-o or sino = who | tatlo = three | maeapit = near | bukon = is not | da = this
+
+baeay = house | suba = river | unga = child | igmanghod = sibling | kamanghuran = youngest sibling
+magueang nga eaki = older brother | mangunguma = farmer | tawo = person | purtahan = door | iwag = light
+lamesa = table | bubungan = roof | ayam = dog | akong = my | among = our, not including you | daya = this | duyon = that
+kita = we, including you | kami = we, not including you | hin-aga = tomorrow | kahapon = yesterday
+makara or makaron = today, now | gabii = evening, night | dag-on = year | pagkaon = food | isda = fish
+humay = cooked rice | karne = meat | katumbae = chili | kwarta = money | sinsilyo = change (money)
+manami = delicious; beautiful, nice (a place) | maaeat = salty | maeamig = cold | mahae = expensive | barato = cheap
+hilaw = unripe | maisot = small | isaea = one | indi = will not, do not
+imaw = he, she | atong = our, including you | san-o or hin-uno = when | kun = if | agud = so that
+eobot = understand | sayod = know | sabat = answer | halipatan = forgot | samit = taste, try
+pasamit = let me taste, let me try | mamati = listen | isueat = write | basaha = read it | alsa = raise
+tuon = study | tanom = plant | puno = tree | sueod = inside; come in | pabugae = be proud of
+maestra = teacher (woman) | estudyante = pupil, student | mabaskog = strong, also loud
+ueo = head | ngipon = tooth | eagnat = fever | bueong = medicine | tumar = take (medicine) | masakit = hurts
+pamatyag = feeling | nagaoy = tired | malipayon = happy | masubo = sad | tangis = cry | akig = angry
+mahadlok = be afraid | kakon = to me | nahidlaw = miss, long for | kinahangean = need | magpahuway = rest
+daea = bring, take | kabii = last night | makusog = strong (a person) | palangga = love | tanan = all, everyone | ham-an = why
+ag = and | uean = rain | linog = earthquake | bagyo = storm | hangin = wind | init = heat, hot | sunog = fire
+hinduna = later | paabot = coming | naghueaw = stopped (rain) | mag adto = go | magpaeayo = stay away
+magkuob = bend down | magpanago = take cover, hide | magkapyot = hold on | magtabok = cross
+pagkalma = stay calm | tabang = help! | buligi = help (someone) | tawagi = call (someone) | euwas = safe
+kuryente = electricity | dagat = sea | karsada = road, street | daean = road, way | madanlog = slippery
+abo = many, much (abu-abo if a lot) | pila = how many | tig pila = how much (price) | maeagko = big | mataas = tall | dikara = here
+agahon = morning | aga-aga = dawn | adlaw = sun, day | buean = month | anwang = carabao | manok = chicken | pispis = bird
+eanas = rice field | eapok = soil | maeambo = fertile | taeamnan = garden | kahoy or puno = tree | saging = banana
+sako = sack | haom = ready | ganit = harvest (rice) | saburi = feed (chickens) | bunyagi = water (plants)
+tuka = peck, eat (birds) | nagsaka = climbed | dakop = catch | pangpang = shore | humbak = wave
+kalmado = calm (sea) | lambat = net | gisi = torn | haboe = weave | sinamay = thread
+buead = dry in the sun, also dried fish | eagi = immediately; also old (things) | eambong = clothes
+akon = mine | amon = ours | eang or lang = only, just | pangabay = please | liko = turn | tuo = right (direction)
+diretso = straight ahead | kanto = corner | kilid = side, beside | maeayo = far | mahaba = long | iya = here
+pundo = stop (in a vehicle, say "Para.") | pamasahe = fare | masakay = will ride | mabaktas = will walk
+halin = leave, depart | nakapanaw = has left | abot = arrive | nagtaeang = took the wrong way (never "made a mistake")
+pagmaneho = driving | barko = ship | baruto = small boat | oras = time, hour | simbahan = church | puno = also "full"
+sangkiri = a little, a few | dun = that | dato = that | napueo = ten | pungkuan = chair | kahon = box
+lugar = place | puea = red | mabahoe = big | mabug-at = heavy | malimpyo = clean | madueom = dark | bag-o = new
+mas ... kaysa = more ... than | mabalik = will come back | naghinueat = waited | kato anay = long ago
+hari = king | estranghero = stranger | bukid = mountain | istar = live, stay | saot = dance | kalye = street
+tunog = sound | maghambae = speak | lengwahe = language | tur-an = teach | maghugod = work hard
+asenso = succeed | dahil = because | pero = but | pobre = poor | estoryahan = tell a story to | namon = by us
+matuod = true | kaya = can | obra = work, do | hueamon = borrow | buligan = help one another
+hinun-anon = meeting | umpisa = start | tapos = finished
+kapyot = hold tight | buyot = just hold | nahuya = shy | nahadlok = afraid | magsaea = make a mistake
+hibaygan = will laugh at | nagtindog = stood up | pumalakpak = clapped | naghambae = said, spoke
+kaantigo = knows how to | magpanaog = come down | mapanaog = will come down | natamaan = got hit
+nagdaog = won | madaog = wins, will win | drayber = driver | pasahero = passenger
+hakita = found (hakita do kwarta) | gin-uli = returned a thing (gin-uli do kwarta)
+bugas = uncooked rice, from the market (paeay is unhusked, humay is cooked)
+hadlukon = will scare (someone) on purpose | huo = yes | nagsakay = rode | kasabat = able to answer | paalin = how, how about
+
+GRAMMAR I HAVE CONFIRMED
+"ro" and "do" (Tagalog "ang") are both OK: Gakatueog ro unga. Isara do purtahan.
+"eon", "eun" and "na" (already) are all accepted.
+"nga" can shorten to "-ng": masyado + nga = masyadong; isaea + nga = isaeang, shortened again to sang.
+These look like the same rule but are still being checked: baha + nga = bahang; daya + nga = dayang.
+"naga-" and "ga-" are both correct in: Nagaeaha si lola. Gaeaha si lola.
+
+PATTERNS IN MY SENTENCES (still being checked, so ask me when unsure)
+Doing it now or as a habit: ga- or naga- (Gakatueog ro unga. Owa ako gakaon it karne.)
+Will do it, or "let us" with kita: ma- (Mabaktas ako. Makaon kita.)
+Done: nag- (Nagsaka imaw.) Can or already did: naka- (Naka kaon ka eon?)
+Done to someone or something: gina- now, gin- finished (Gina tuka it pispis do paeay. Gin daea it mangunguma do unga sa baeay.)
+With gina-, "it" marks the doer and "do" what it is done to. With naga-, "do" or "ro" marks the doer and "it" the thing.
+"owa ... it" = there is none, do not have (Owa ako it kwarta. Owa si Maria it sabat.) After owa the verb can take ka- (Owa pa ako kakaon.)
+"bukon ... it" = is not (Bukon it among baeay da.) "indi" = do not (Indi mahadlok.)
+"nahadlok" = is or was afraid. "mahadlok" goes with "indi" (Indi mahadlok).
+"Ro X hay Y" = X is Y (Ro eambong hay puea.)
+ha- in hakita, haeobtan and halipatan looks like the Tagalog na- (nakita, naintindihan, nalimutan).
+-on on a verb looks like the Tagalog -in, for what will be done to someone or something (hadlukon, obrahon, bue-on).
+Counting: number + nga + ka + thing (napueo nga ka pungkuan, isaeang ka hari).
+Commands often end in -a or -i (basaha, hueata, tawagi, buligi) or start with mag- or pag.
+
+MODEL SENTENCES
+May pagka kaeas-kaeas eang sanda pero mabuot mat a. = They are just a bit rowdy, but they are good kids.
+Dangae ing talibong. Baid anay para magtaeom gid. = Your talibong is dull. Sharpen it first so it gets really sharp.
+Mamaea do bailan, dugangi it tubi. = The whetstone is dry. Add water.
+Owa ka man gatan-aw. = You are not even looking.
+Naduea ako! = I am lost!
+Ginalibutan nanda ako! = They are surrounding me!
+Akon da. = This is mine.
+Gabii ko ra bue-on. = I will take that tonight.
+Kompleto pa do tanan. = Everything is still complete.
+Owa gid it nagbuhin. = Nothing was lost at all.
+
+GREETINGS
+Mayad-ayad nga agahon. = Good morning.
+Mayad-ayad nga hapon, Ma'am. = Good afternoon, Ma'am.
+Mayad-ayad nga gabii sa tanan. = Good evening, everyone.
+Kamusta ka? = How are you?
+Mayad man, saeamat. = I am fine, thank you.
+Ano ing pangaean? = What is your name?
+Ro akong pangaean hay Maria. = My name is Maria.
+Taga siin ka? = Where are you from?
+Taga Numancia ako. = I am from Numancia.
+Sueod. (or: Saylo.) = Come in.
+Pag pungko anay. = Please sit down.
+Abo gid nga saeamat. = Thank you very much.
+Owa it kung anuman. = You are welcome.
+Pasensya gid, naulihi ako. = I am sorry, I am late.
+Pwede maka agi? = Excuse me, may I pass?
+Dahan sa pag pauli. = Take care on your way home.
+Makita kita hin-aga. = See you tomorrow.
+Mabuhay eot a kita nga owa nagkita. = We have not seen each other for a long time.
+Kaantigo ka mag inakeanon? = Do you speak Akeanon?
+Pwede ka kahambae it madahan? = Please speak slowly.
+
+FAMILY AND HOME
+Daya ro akong nanay. = This is my mother.
+Tatlo ro akong igmanghod. = I have three siblings.
+Mangunguma ro akong tatay. = My father is a farmer.
+Maeapit sa suba ro among baeay. = Our house is near the river.
+Gakatueog ro unga. = The child is sleeping.
+Nagaeaha si lola sa kusina. (or: Gaeaha) = Grandmother is cooking in the kitchen.
+Isara do purtahan. = Close the door.
+Paeungon do iwag bago magkatueog. = Turn off the light before you sleep.
+Sino do tawo sa baeay? = Who is at home?
+Owa it tawo sa baeay. = Nobody is at home.
+Ro akong magueang nga eaki hay naga obra sa Manila. = My older brother works in Manila.
+Ro among kamanghuran hay maisot pa. = Our youngest is still small.
+Paga kaslon sanda sa masunod nga dag-on. = They are getting married next year.
+Buligi si lolo mo. = Help your grandfather.
+Nageaba ako kahapon. = I did the laundry yesterday.
+Ro ayam hay sa idaeom it lamesa. = The dog is under the table.
+Nagatueo ro among bubungan. = Our roof is leaking.
+Magsilhig ka sa palibot it baeay. = Sweep around the house.
+Bukon it among baeay da. = This is not our house.
+Dungan kami mag ihapon kada gabii. = We eat supper together every night.
+
+FOOD AND MARKET
+Nagutom ako. = I am hungry.
+Makaon kita. = Let us eat.
+Naka kaon ka eon? = Have you eaten?
+Owa pa ako kakaon. = I have not eaten yet.
+Manami ro pagkaon. = The food is delicious.
+Masyadong maaeat ro sopas. = The soup is too salty.
+Gusto kong mag-inom it maeamig nga tubi. = I want to drink cold water.
+Tig pila daya? = How much is this?
+May ayo pa? = Can you lower the price?
+Taw-i ako it sang kilo nga isda. = Give me one kilo of fish.
+Eaha eun do humay. = The rice is cooked.
+Indi pag abu-a ro katumbae. = Do not put in too much chili.
+Hilaw pa ro manga. = The mango is still unripe.
+Nagbakae ako it tinuea sa tindahan. = I bought vegetables at the market.
+Hara ing sinsilyo. = Here is your change.
+Owa ako it kwarta. = I have no money.
+Mas barato daya kaysa duyon. = This is cheaper than that.
+Mahae do isda makara. (or: makaron) = Fish is expensive today.
+Owa ako gakaon it karne. = I do not eat meat.
+Sin-o nag eaha kara? = Who cooked this?
+
+SCHOOL
+Mayad-ayad nga agahon, mga unga. = Good morning, children.
+Buksan ninyo do inyong mga libro. = Open your books.
+Mamati kamo it mayad. = Listen carefully.
+Naintindihan nyo? = Do you understand?
+Owa ako it haeobtan. = I do not understand.
+Alsa it alima kun sayod ninyo do sabat. = Raise your hand if you know the answer.
+Isueat ro imong pangaean sa papel. = Write your name on the paper.
+Basaha daya it mabaskog. = Read this aloud.
+Sin-o do absent makaron? = Who is absent today?
+Naga eksplikar do maestra it leksyon. = The teacher is explaining the lesson.
+Owa kita it klase hin-aga. = We have no class tomorrow.
+Indi magdieagan sa sueod it kwarto. = Do not run inside the room.
+Tama ro imong sabat. = Your answer is correct.
+Samit it uman. = Try again.
+Mas mayad imaw magbasa makaron kaysa dati. = She reads better now than before.
+Halipatan ko do akong assignment. = I forgot my assignment.
+Naga tanom do mga estudyante it puno. = The pupils are planting trees.
+San-o do atong exam? = When is our exam?
+Pag tuon it mayad agud makapasa ka. = Study hard so you will pass.
+Gina pabugae ka gid namon. = We are proud of you.
+
+HEALTH AND FEELINGS
+Masakit ang ueo. = My head hurts.
+May eagnat do unga. = The child has a fever.
+Sa siin do masakit? = Where does it hurt?
+Pag tumar it bueong pagkatapos kumaon. = Take your medicine after eating.
+Mayad eun ang pamatyag. = I feel better now.
+Nagaoy ako. = I am tired.
+Malipayon ako makaron. = I am happy today.
+Naga tangis imaw. = She is crying.
+Ham-an masubo ka? = Why are you sad?
+Indi mahadlok. = Do not be afraid.
+Akig imaw kakon. = He is angry with me.
+Nahidlaw ako sa akong pamilya. = I miss my family.
+Maghugas ka it alima. = Wash your hands.
+Kinahangean mo magpahuway. = You need to rest.
+Gin daea imaw sa ospital. = He was brought to the hospital.
+Indi ako makatueog kabii. = I could not sleep last night.
+Masakit ang ngipon. = My tooth aches.
+Makusog ka. = You are strong.
+Palangga ta ikaw. = I love you.
+Maging maayos man do tanan. = Everything will be all right.
+
+WEATHER AND SAFETY
+Mauean. = It is raining (now).
+Mauean hinduna. = It will rain later.
+Masyadong init makaron. = It is very hot today.
+Mabaskog ro hangin. = The wind is strong.
+May paabot nga bagyo. = A storm is coming.
+Naga daeom do tubi sa suba. = The river is rising (the water is getting deeper).
+Mag adto eagi sa evacuation center makaron. = Go to the evacuation center now.
+Magdaea it tubi, pagkaon, ag mga bueong. = Bring water, food and medicine.
+May linog! = There is an earthquake!
+Magkuob, magpanago, ag magkapyot. = Bend down, take cover and hold on.
+Magpaeayo sa dagat. = Stay away from the sea.
+Tabang! = Help!
+May sunog! = There is a fire!
+Owa it kuryente! = There is no electricity!
+Euwas eon ro tanan? = Is everyone safe?
+Indi magtabok sa may bahang karsada. = Do not cross the flooded road.
+Madanlog ro daean. = The road is slippery.
+Pagkalma. = Stay calm.
+Tawagi si kapitan. = Call the (barangay) captain.
+Naghueaw eun do uean. = The rain has stopped.
+
+FARM AND SEA
+Nagtanom kami it paeay ko isaeang buean. = We planted rice last month.
+Haom eun do paeay sa pag ganit. = The rice is ready for harvest.
+Ro anwang hay sa eanas. = The carabao is in the field.
+Saburi do manok. = Feed the chickens.
+Mataas do puno it niyog. = The coconut tree is tall.
+Nagsaka imaw sa puno it niyog. = He climbed the coconut tree.
+Nagpangisda akon tiyo kada aga-aga. = My uncle goes fishing at dawn.
+Abo amon dakop nga isda. = We caught many fish.
+Ro baruto hay sa pangpang. = The boat is on the shore.
+Kalmado ro dagat makaron. = The sea is calm today.
+Maeagko ro humbak. = The waves are big.
+Ibuead mo ro paeay sa adlaw. = Dry the rice in the sun.
+Gina tuka it pispis do paeay. = The birds are eating the rice.
+Maeambo do eapok dikara. = The soil is fertile here.
+Abo nga saging sa taeamnan. = There are many bananas in the garden.
+Nagahaboe sanda it sinamay nga piña. = They are weaving piña thread.
+Bunyagi do mga tanom kada agahon. = Water the plants every morning.
+Gisi do lambat. = The net is torn.
+Pilang ka sako do gin ani ninyo? = How many sacks did you harvest?
+Si lolo do nagtanom it dayang kahoy. = Grandfather planted this tree.
+
+TRAVEL
+Siin ka ga adto? = Where are you going?
+Ga adto ako sa Kalibo. = I am going to Kalibo.
+Sa siin do terminal? = Where is the terminal?
+Liko ka sa tuo sa kanto. = Turn right at the corner.
+Diretso lang. = Go straight ahead.
+Maeayo dun iya. = It is far from here.
+Pundo dikara, pangabay. = Stop here, please.
+Tig pila do pamasahe? = How much is the fare?
+Puno do traysikel. = The tricycle is full.
+Masakay kita it dyip. = Let us ride the jeep.
+Mabaktas ako. = I will walk.
+Hueata ako. = Wait for me.
+Anong oras ga halin do barko? = What time does the boat leave?
+Mahaba do tulay. = The bridge is long.
+Nagtaeang ako pa adto iya. = I took the wrong road coming here.
+Dahan sa pagmaneho. = Drive slowly.
+Kabii kami nag abot. = We arrived last night.
+Nakapanaw na sanda. (or: eon, eun) = They have already left.
+Naka adto ka na sa Boracay? = Have you been to Boracay?
+Ro simbahan hay sa kilid it plasa. = The church is beside the plaza.
+
+TIME AND DESCRIPTION
+Anong oras eon? = What time is it?
+Alas tres eun. = It is three o'clock.
+Anong adlaw makara? = What day is it today?
+Sabado makaron. = Today is Saturday.
+Iya ako kahapon. = I was here yesterday.
+Mabalik ako hin-aga. = I will come back tomorrow.
+May napueo nga ka pungkuan. = There are ten chairs.
+Pilang dag-on ka eon? = How old are you?
+Imaw hay dose anyos eun. = She is twelve years old.
+Ro eambong hay puea. = The shirt is red.
+Daya hay mabahoe, dato hay maisot. = This is big, that is small.
+Mas mataas imaw kaysa kakon. = He is taller than me.
+Daya do pinakamanami nga lugar. = This is the most beautiful place.
+Mabug-at do kahon. = The box is heavy.
+Malimpyo do tubi. = The water is clean.
+Abo nga tawo. (a lot: Abu-abo nga tawo.) = There are many people.
+Sangkiri do nag abot. = Only a few came.
+Madueom eot a. = It is already dark.
+Bag-o dun. = That is new.
+Naghinueat kami it sang-oras. = We waited for one hour.
+
+CULTURE AND STORIES
+Ro Ati-Atihan hay sa Enero. = The Ati-Atihan is in January.
+Naga saot ro mga tawo sa kalye. = The people are dancing in the street.
+Mamati kamo sa tunog it mga tamboe. = Listen to the sound of the drums.
+Gina kabugae namon, Akeanon kami. = We are proud to be Akeanon.
+Maghambae kita sa aton sariling lengwahe. = Let us speak our own language.
+Tur-an ta do mga inunga nga maghambae it Akeanon. = Let us teach the children to speak Akeanon.
+Kato anay, may isaeang ka hari. = Long ago, there was a king.
+Naga istar imaw maeapit sa bukid. = He lived near the mountain.
+Isaeang adlaw, may nag abot nga estranghero. = One day, a stranger arrived.
+Kun maghugod ka, maga asenso ka gid. = If you work hard, you will succeed.
+Nagpanaw imaw dahil akig imaw. = He left because he was angry.
+Pobre sanda, pero malipayon. = They were poor, but they were happy.
+Estoryahan ka nakon. = I will tell you a story.
+Bukon dun it matuod. = That is not true.
+Owa ako kasayod. = I do not know.
+Kaya ko obrahon dun. = I can do that.
+Pwede ko hueamon ing bolpen? = May I borrow your pen?
+Buligan ta eo kada isaea. = Let us help one another.
+Ro hinun-anon hay maga umpisa it alas-otso. = The meeting will start at eight.
+Tapos eun do atong obra. = Our work is finished.
+
+MORE SENTENCES (from testing AIs, all confirmed by me)
+Nahadlok ro unga sa maeagko nga humbak. = The child is afraid of the big wave.
+Hadlukon ko imaw. = I will scare him.
+Hakita it drayber do kwarta. = The driver found the money.
+Naduea ro among anwang dahil mauean. = Our carabao got lost because it was raining.
+Pwede ka eon kasabat kakon sa inakeanon? = Can you answer me in Akeanon now?
+Tama tanan. = All correct.
+
+STORY 1, written by an AI from my words and approved by me: The Farmer and the Child
+Kato anay, may isaeang ka mangunguma. Naga istar imaw maeapit sa suba. Pobre imaw, pero malipayon.
+Isaeang adlaw, nag abot ro bagyo. Mabaskog ro hangin. Naga daeom do tubi sa suba.
+"Tabang! Tabang!" May unga sa idaeom it tulay. Naga tangis imaw.
+Naghambae ro mangunguma, "Indi mahadlok. Magkapyot ka kakon."
+Gin daea it mangunguma do unga sa baeay. Naghueaw eun do uean. Nag abot ro nanay it unga.
+Naghambae imaw, "Abo gid nga saeamat."
+Naghambae ro mangunguma, "Owa it kung anuman. Buligan ta eo kada isaea."
+
+STORY 2, written by an AI from my words and approved by me: Maria and Our Language
+Ro pangaean it estudyante hay Maria. Kaantigo imaw mag inakeanon, pero nahuya imaw maghambae sa klase.
+Isaeang adlaw, naghambae ro maestra, "Mga unga, hin-aga maghambae kita sa aton sariling lengwahe."
+Owa si Maria it sabat. Sa baeay, naghambae si lola, "Ham-an masubo ka?"
+"Nahadlok ako, lola. Kun magsaea ako, hibaygan ako nanda."
+"Indi mahadlok. Kun magsaea ka, samit it uman."
+Sa masunod nga adlaw, naghambae ro maestra, "Maria, pwede ka kahambae it Akeanon?"
+Nagtindog si Maria. Naghambae imaw it mabaskog, "Akeanon ako, ag gina kabugae ko do atong lengwahe!"
+Pumalakpak ro mga estudyante. Naghambae ro maestra, "Gina pabugae ka gid namon, Maria."
+
+NOT THE SAME AS TAGALOG
+"bukid" is a mountain, not a farm field (that is "eanas"). "mabahoe" is big, not "mabaho" (smelly).
+"nagsaka" is climbed, not farming as in "magsasaka". "sinamay" is thread, not the woven cloth.
+"ang" in "Masakit ang ueo" means "my" (my head), not the Tagalog "ang". Still being checked: it may be short for "akong".
+"mabuhay" in "Mabuhay eot a kita nga owa nagkita" is about a long time, not "long live" or "welcome".
+"kita" in "Makita kita hin-aga" is "we" (Tagalog "tayo"), not "I ... you" as in "Mahal kita".
+"among" in "among baeay" is "our" (Tagalog "aming"), not "my". "My" is "akong".
+
+COMMON MISTAKES (wrong > right)
+tueay > tulay | palay > paeay | bulad > buead | tubig > tubi | lubi > niyog | tambor > tamboe
+bulawan > bueawan | liwat > uman | hulat > hueat | nadura > naduea | nila > nanda
+wala ka man nagatan-aw > owa ka man gatan-aw | akon ni > akon da | maayo nga tawo > mayad nga tawo
+manug-buligay > manugbulig | dasig nga kamot > madasig nga alima | maribok (rowdy) > kaeas-kaeas
+kun magtaeang ako (if I make a mistake) > kun magsaea ako | salamat > saeamat
+damo (Hiligaynon) > abo | diri (Hiligaynon) > dikara | wa'y (Cebuano) > owa it | ilaw > iwag
+ligtas na ang bata > euwas eon ro unga | iligtas ang kuting > euwasa ro kuting
+sandali lang > hueat anay | kaon anay ko > makaon eang ako | sa taas ako > sa mataas ako
+akin na ang huli mo > akon eon ing dakop | balik na ako sa dagat > mabalik ako sa dagat
+nakuha nila > nadaea nanda | hangin lang ang natamaan > hangin eang ro natamaan | hala, galing > hala, mayad gid
+uli na ako > mapauli eon ako | indi ako kamaan manaog > indi ako kaantigo magpanaog
+wa'y madaog diri > owa it nagdaog dikara
